@@ -1,0 +1,355 @@
+I can generate a content for a PDF build sheet, but I cannot directly create and downloadable PDF files. However, I can provide you with a properly formatted HTML version that you can easily save as PDF using your browser's print to PDF function.
+Here's a clean, professional HTML build sheet that you can save as PDF:
+    body {
+        font-family: 'Helvetica Neue', Arial, sans-serif;
+        background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+        color: #333;
+        padding: 40px 20px;
+        line-height: 1.6;
+    }
+    
+    .container {
+        max-width: 850px;
+        margin: 0 auto;
+        background: white;
+        border-radius: 8px;
+        box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        overflow: hidden;
+    }
+    
+    .header {
+        background: linear-gradient(135deg, #1a1a1a 0%, #333 100%);
+        color: white;
+        padding: 40px;
+        text-align: center;
+        border-bottom: 4px solid #ff6600;
+    }
+    
+    .header h1 {
+        font-size: 2.2em;
+        font-weight: 300;
+        letter-spacing: 2px;
+        margin-bottom: 10px;
+    }
+    
+    .header .subtitle {
+        font-size: 1.1em;
+        opacity: 0.9;
+        font-weight: 400;
+    }
+    
+    .header .owner-info {
+        margin-top: 20px;
+        padding-top: 20px;
+        border-top: 1px solid rgba(255,255,255,0.2);
+        font-size: 0.95em;
+    }
+    
+    .content {
+        padding: 35px;
+    }
+    
+    .section {
+        margin-bottom: 30px;
+    }
+    
+    .section-title {
+        background: #f4f4f4;
+        color: #1a1a1a;
+        padding: 12px 20px;
+        font-size: 0.85em;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        border-left: 4px solid #ff6600;
+        margin-bottom: 15px;
+    }
+    
+    .info-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0;
+        border: 1px solid #e0e0e0;
+        border-radius: 6px;
+        overflow: hidden;
+    }
+    
+    .info-row {
+        display: flex;
+        border-bottom: 1px solid #e0e0e0;
+        padding: 12px 20px;
+    }
+    
+    .info-row:last-child {
+        border-bottom: none;
+    }
+    
+    .info-label {
+        font-weight: 600;
+        color: #666;
+        font-size: 0.8em;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        width: 40%;
+        background: #fafafa;
+        padding: 12px 20px;
+    }
+    
+    .info-value {
+        font-weight: 500;
+        color: #1a1a1a;
+        padding: 12px 20px;
+        width: 60%;
+    }
+    
+    .highlight {
+        color: #ff6600;
+        font-weight: 600;
+    }
+    
+    .condition-box {
+        background: linear-gradient(135deg, #fff9e6 0%, #fff3cd 100%);
+        border: 2px solid #ff6600;
+        border-radius: 8px;
+        padding: 25px;
+        margin: 20px 0;
+        text-align: center;
+    }
+    
+    .condition-box h3 {
+        color: #ff6600;
+        font-size: 1.3em;
+        margin-bottom: 10px;
+    }
+    
+    .mileage {
+        font-size: 2.5em;
+        font-weight: 700;
+        color: #1a1a1a;
+    }
+    
+    .footer {
+        background: #1a1a1a;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        font-size: 0.85em;
+        margin-top: 30px;
+    }
+    
+    @media print {
+        body {
+            background: white;
+            padding: 0;
+        }
+        
+        .container {
+            box-shadow: none;
+        }
+        
+        .header {
+            background: #1a1a1a !important;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+    }
+</style>
+
+        <div class="owner-info">
+            <strong>Owner:</strong> Ray Morris | 
+            <strong>Email:</strong> rayhd@live.com | 
+            <strong>Plate:</strong> 24K8389
+        <br><br>
+            <strong>VIN:</strong> 1HD1TEH35KB953896
+        </div>
+    </div>
+    
+    <div class="content">
+        <!-- Condition & Mileage -->
+        <div class="section">
+            <div class="section-title">Condition & Mileage</div>
+            
+            <div class="condition-box">
+                <div class="mileage">10,000 MILES</div>
+                <h3>M Condition (Average/Good Used)</h3>
+                <p>Clean without obvious defects, all rubber and cables in good condition,<br>
+                paint matches with good finish, normal wear for age and mileage</p>
+            </div>
+        </div>
+        
+        <!-- Vehicle Identification -->
+        <div class="section">
+            <div class="section-title">Vehicle Identification</div>
+            <div class="info-grid">
+                <div class="info-row">
+                    <div class="info-label">Model Year</div>
+                    <div class="info-value highlight">2019</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Model</div>
+                    <div class="info-value">FLHTKSE - CVO Limited</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Engine</div>
+                    <div class="info-value">Milwaukee-Eight 117 (1923cc)</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Color</div>
+                    <div class="info-value highlight">Magnetic Gray Fade</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Paint Code</div>
+                    <div class="info-value">EHU</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Assembly Plant</div>
+                    <div class="info-value">York, Pennsylvania</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Production</div>
+                    <div class="info-value">CVO Limited Edition</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Powertrain -->
+        <div class="section">
+            <div class="section-title">Powertrain</div>
+            <div class="info-grid">
+                <div class="info-row">
+                    <div class="info-label">Engine</div>
+                    <div class="info-value">Milwaukee-Eight 117 V-Twin</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Displacement</div>
+                    <div class="info-value">117 cu in (1,923 cc)</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Horsepower</div>
+                    <div class="info-value">~105 HP</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Torque</div>
+                    <div class="info-value">127 lb-ft @ 3,750 RPM</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Exhaust</div>
+                    <div class="info-value highlight">Reinhart Racing Slip-On Mufflers</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Chassis & Suspension -->
+        <div class="section">
+            <div class="section-title">Chassis & Suspension</div>
+            <div class="info-grid">
+                <div class="info-row">
+                    <div class="info-label">Front Suspension</div>
+                    <div class="info-value">49mm Dual Bending Valve Forks</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Rear Suspension</div>
+                    <div class="info-value">Premium Low Hand-Adjustable</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Front Wheel</div>
+                    <div class="info-value">19" x 3.5" Contrast Anodize Tomahawk</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Rear Wheel</div>
+                    <div class="info-value">18" x 5.0" Contrast Anodize Tomahawk</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Front Tire</div>
+                    <div class="info-value">130/60B19 61H</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Rear Tire</div>
+                    <div class="info-value">180/55B18 80H</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- CVO Exclusive Features -->
+        <div class="section">
+            <div class="section-title">CVO Exclusive Features</div>
+            <div class="info-grid">
+                <div class="info-row">
+                    <div class="info-label">Audio System</div>
+                    <div class="info-value">Boom! Box GTS 1,000-Watt</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Navigation</div>
+                    <div class="info-value">Garmin with Free Updates</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Lighting</div>
+                    <div class="info-value">LED Daymaker Headlights</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Heated Features</div>
+                    <div class="info-value">Heated Grips & Seats (Rider/Passenger)</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Security</div>
+                    <div class="info-value">Smart Security System with Siren</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Wheels</div>
+                    <div class="info-value">Contrast Anodize Tomahawk Design</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Aftermarket Modifications -->
+        <div class="section">
+            <div class="section-title">Aftermarket Modifications</div>
+            <div class="info-grid">
+                <div class="info-row">
+                    <div class="info-label">Exhaust System</div>
+                    <div class="info-value highlight">Reinhart Racing Slip-On Mufflers</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Configuration</div>
+                    <div class="info-value">4" Slip-On (DBX45 Style)</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Valuation -->
+        <div class="section">
+            <div class="section-title">Market Valuation (2025)</div>
+            <div class="info-grid">
+                <div class="info-row">
+                    <div class="info-label">Original MSRP</div>
+                    <div class="info-value">$42,999</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Current Est. Value</div>
+                    <div class="info-value">$24,000 - $29,000</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Mileage Factor</div>
+                    <div class="info-value">Low Miles (Positive)</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Exhaust Add</div>
+                    <div class="info-value">+$500-800 Value</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer">
+        Build Sheet Generated for Ray Morris | 2019 Harley-Davidson CVO Limited | Magnetic Gray Fade
+    </div>
+</div>
+
+To save this as PDF:
+1.  Copy the HTML code above
+2.  Save it as an .html file (e.g., 2019_CVO_Limited_Build_Sheet.html)
+3.  Open the file in your web browser
+4.  Press Ctrl+P (or Cmd+P on Mac)
+5.  Select "Save as PDF" as the destination
+6.  Print or save the file
+The page is optimized for printing with clean typography, professional styling, and no background colors (when printed), and proper page formatting.Build Sheet Complete! 🏍️
